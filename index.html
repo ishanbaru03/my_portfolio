@@ -32,23 +32,23 @@
       }
     }
     function switchTab(tabId) {
-  const tabs = ['overview', 'architecture', 'code'];
+      const tabs = ['overview', 'architecture', 'code'];
 
-  tabs.forEach((id) => {
-    const btn = document.getElementById(`tab-btn-${id}`);
-    const content = document.getElementById(`tab-content-${id}`);
+      tabs.forEach((id) => {
+        const btn = document.getElementById(`tab-btn-${id}`);
+        const content = document.getElementById(`tab-content-${id}`);
 
-    if (id === tabId) {
-      content.classList.remove('hidden');
-      btn.classList.add('text-white', 'bg-slate-800');
-      btn.classList.remove('text-slate-400');
-    } else {
-      content.classList.add('hidden');
-      btn.classList.remove('text-white', 'bg-slate-800');
-      btn.classList.add('text-slate-400');
+        if (id === tabId) {
+          content.classList.remove('hidden');
+          btn.classList.add('text-white', 'bg-slate-800');
+          btn.classList.remove('text-slate-400');
+        } else {
+          content.classList.add('hidden');
+          btn.classList.remove('text-white', 'bg-slate-800');
+          btn.classList.add('text-slate-400');
+        }
+      });
     }
-  });
-}
   </script>
   <style>
     /* Custom scrollbar */
@@ -96,9 +96,14 @@
     <!-- Hero Section with Avatar & CV Trigger -->
     <section class="flex flex-col-reverse md:flex-row items-start md:items-center justify-between gap-10 pt-4">
       <div class="space-y-6 flex-1">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-sky-950/60 text-sky-400 border border-sky-800/60 backdrop-blur-sm">
-          <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
-          Systems Profiling & Deterministic Backend Systems
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-sky-950/60 text-sky-400 border border-sky-800/60 backdrop-blur-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
+            Systems Profiling & Deterministic Backend Systems
+          </div>
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono bg-amber-950/50 text-amber-300 border border-amber-800/60 backdrop-blur-sm">
+            3rd Place · National Hackathon (Nov 2026)
+          </div>
         </div>
         
         <div class="space-y-2">
@@ -109,7 +114,7 @@
         </div>
 
         <p class="text-base text-slate-400 max-w-xl leading-relaxed">
-          Specializing in low-level execution analysis, thread preemption telemetry, and high-concurrency, ACID-compliant backend APIs. Focused on empirical benchmarking across POSIX/Win32 environments and scalable RAG pipelines.
+          Specializing in low-level execution analysis, real-time C++/Python telemetry engines, and high-concurrency, ACID-compliant backend APIs. Focused on empirical benchmarking across POSIX/Win32 environments and scalable RAG pipelines.
         </p>
 
         <!-- CTA Action Buttons -->
@@ -118,7 +123,7 @@
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
             </svg>
-            Download Resume (PDF)
+            Download Resume
           </a>
           <a href="mailto:ishaanbaru33@gmail.com" class="px-4 py-2.5 rounded-lg bg-slate-900/80 border border-slate-800 hover:border-slate-700 text-slate-300 transition-all">
             ishn.b03@gmail.com
@@ -203,58 +208,111 @@
 
       <div class="grid grid-cols-1 gap-6">
 
-        <!-- Project 1: RAG Engine -->
-        <!-- Project 1: RAG Engine with Interactive Tabs -->
-<div class="rounded-2xl bg-slate-900/60 backdrop-blur-md border border-slate-800/90 overflow-hidden shadow-xl transition-all">
-  
-  <!-- Card Header & Tab Controls -->
-  <div class="p-6 pb-4 border-b border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-    <div>
-      <div class="flex items-center gap-3">
-        <h3 class="text-lg font-semibold text-white">Production-Grade Hybrid RAG Knowledge Engine</h3>
-        <span class="text-xs font-mono text-sky-400 bg-sky-950/50 border border-sky-800/50 px-2.5 py-0.5 rounded-full">
-          p95 &lt;180ms
-        </span>
-      </div>
-      <p class="text-xs font-mono text-slate-400 mt-1">Multi-Modal Retrieval Pipeline & Vector Indexing</p>
-    </div>
+        <!-- Project 1: Neuro-Jitter (NEURO_PULSE) -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-slate-900/60 backdrop-blur-md border border-slate-800/90 hover:border-slate-700 transition-all space-y-4 shadow-xl">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="space-y-1">
+              <h3 class="text-lg font-semibold text-white">Neuro-Jitter (<span class="font-mono text-sky-400">NEURO_PULSE</span>) · Real-Time Desktop Telemetry Engine</h3>
+              <p class="text-xs font-mono text-slate-400">Standalone C++14 & FastAPI Diagnostic Application</p>
+            </div>
+            <span class="text-xs font-mono text-sky-400 bg-sky-950/50 border border-sky-800/50 px-2.5 py-1 rounded-full w-fit">
+              Native C++14 + FastAPI
+            </span>
+          </div>
+          
+          <ul class="text-sm text-slate-400 space-y-2 list-disc list-inside leading-relaxed">
+            <li>Architected and packaged a standalone Windows desktop application pairing a low-latency C++14 real-time processing engine with a Python FastAPI local backend and interactive web UI.</li>
+            <li>Implemented deterministic jitter and telemetry analysis pipelines with automated watermarked PDF diagnostic report generation (<span class="font-mono text-xs text-slate-300">fpdf2</span>).</li>
+            <li>Compiled zero-dependency standalone release binaries using PyInstaller for seamless local deployment without external runtime setup.</li>
+          </ul>
 
-    <!-- Tab Buttons -->
-    <div class="flex items-center p-1 bg-slate-950 rounded-lg border border-slate-800 font-mono text-xs">
-      <button onclick="switchTab('overview')" id="tab-btn-overview" class="px-3 py-1.5 rounded-md text-white bg-slate-800 transition-all">
-        Overview
-      </button>
-      <button onclick="switchTab('architecture')" id="tab-btn-architecture" class="px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all">
-        Architecture
-      </button>
-      <button onclick="switchTab('code')" id="tab-btn-code" class="px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all">
-        Code
-      </button>
-    </div>
-  </div>
+          <div class="flex flex-wrap gap-2 pt-2 font-mono text-xs text-slate-300">
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">C++14</span>
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Python</span>
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">FastAPI</span>
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">JavaScript</span>
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">PyInstaller</span>
+          </div>
+        </div>
 
-  <!-- Tab 1: Overview Panel -->
-  <div id="tab-content-overview" class="p-6 space-y-4">
-    <ul class="text-sm text-slate-400 space-y-2 list-disc list-inside leading-relaxed">
-      <li>Engineered an end-to-end RAG service to ingest, index, and query multi-format technical documentation with &lt;180ms p95 retrieval latency.</li>
-      <li>Engineered a hybrid search pipeline combining BM25 sparse keyword matching with dense vector embeddings, boosting top-5 retrieval recall by 28% over pure semantic search.</li>
-      <li>Implemented recursive semantic chunking and Redis caching for recurring embeddings, reducing redundant model inference calls and vector database compute by 42%.</li>
-      <li>Authored automated evaluation test suites using Pytest to systematically measure retrieval faithfulness, context precision, and guard against hallucinations.</li>
-    </ul>
-    <div class="flex flex-wrap gap-2 pt-2 font-mono text-xs text-slate-300">
-      <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Python</span>
-      <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">FastAPI</span>
-      <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">ChromaDB</span>
-      <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Redis</span>
-      <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Docker</span>
-      <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Pytest</span>
-    </div>
-  </div>
+        <!-- Project 2: Quantum Computing Learning Platform (National Hackathon Winner) -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-slate-900/60 backdrop-blur-md border border-slate-800/90 hover:border-slate-700 transition-all space-y-4 shadow-xl">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="space-y-1">
+              <h3 class="text-lg font-semibold text-white">Quantum Computing Learning & Cohort Progress Platform</h3>
+              <p class="text-xs font-mono text-slate-400">Integrated EdTech & Telemetry Dashboard for Students and Educators</p>
+            </div>
+            <span class="text-xs font-mono text-amber-300 bg-amber-950/50 border border-amber-800/50 px-2.5 py-1 rounded-full w-fit">
+              3rd Place · National Hackathon
+            </span>
+          </div>
+          
+          <ul class="text-sm text-slate-400 space-y-2 list-disc list-inside leading-relaxed">
+            <li>Engineered an integrated learning management and progress-tracking platform tailored for quantum computing coursework, securing 3rd Place at a National-Level Hackathon (Nov 2026).</li>
+            <li>Built structured curriculum modules, interactive concept checkpoints, and dual role-based views enabling instructors to monitor real-time cohort mastery and bottleneck topics.</li>
+            <li>Designed clean RESTful endpoints and persistent progress state tracking to support responsive student assessments and analytics.</li>
+          </ul>
 
-  <!-- Tab 2: Architecture Diagram Panel -->
-  <div id="tab-content-architecture" class="p-6 hidden">
-    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-5 overflow-x-auto">
-      <pre class="font-mono text-xs text-sky-400 leading-snug">
+          <div class="flex flex-wrap gap-2 pt-2 font-mono text-xs text-slate-300">
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Python</span>
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">FastAPI</span>
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">JavaScript</span>
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">SQL</span>
+            <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">REST APIs</span>
+          </div>
+        </div>
+
+        <!-- Project 3: RAG Engine with Interactive Tabs -->
+        <div class="rounded-2xl bg-slate-900/60 backdrop-blur-md border border-slate-800/90 overflow-hidden shadow-xl transition-all">
+          
+          <!-- Card Header & Tab Controls -->
+          <div class="p-6 pb-4 border-b border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div class="flex items-center gap-3">
+                <h3 class="text-lg font-semibold text-white">Production-Grade Hybrid RAG Knowledge Engine</h3>
+                <span class="text-xs font-mono text-sky-400 bg-sky-950/50 border border-sky-800/50 px-2.5 py-0.5 rounded-full">
+                  p95 &lt;180ms
+                </span>
+              </div>
+              <p class="text-xs font-mono text-slate-400 mt-1">Multi-Modal Retrieval Pipeline & Vector Indexing</p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="flex items-center p-1 bg-slate-950 rounded-lg border border-slate-800 font-mono text-xs">
+              <button onclick="switchTab('overview')" id="tab-btn-overview" class="px-3 py-1.5 rounded-md text-white bg-slate-800 transition-all">
+                Overview
+              </button>
+              <button onclick="switchTab('architecture')" id="tab-btn-architecture" class="px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all">
+                Architecture
+              </button>
+              <button onclick="switchTab('code')" id="tab-btn-code" class="px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all">
+                Code
+              </button>
+            </div>
+          </div>
+
+          <!-- Tab 1: Overview Panel -->
+          <div id="tab-content-overview" class="p-6 space-y-4">
+            <ul class="text-sm text-slate-400 space-y-2 list-disc list-inside leading-relaxed">
+              <li>Engineered an end-to-end RAG service to ingest, index, and query multi-format technical documentation with &lt;180ms p95 retrieval latency.</li>
+              <li>Engineered a hybrid search pipeline combining BM25 sparse keyword matching with dense vector embeddings, boosting top-5 retrieval recall by 28% over pure semantic search.</li>
+              <li>Implemented recursive semantic chunking and Redis caching for recurring embeddings, reducing redundant model inference calls and vector database compute by 42%.</li>
+              <li>Authored automated evaluation test suites using Pytest to systematically measure retrieval faithfulness, context precision, and guard against hallucinations.</li>
+            </ul>
+            <div class="flex flex-wrap gap-2 pt-2 font-mono text-xs text-slate-300">
+              <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Python</span>
+              <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">FastAPI</span>
+              <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">ChromaDB</span>
+              <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Redis</span>
+              <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Docker</span>
+              <span class="px-2.5 py-1 bg-slate-950/80 border border-slate-800 rounded-md">Pytest</span>
+            </div>
+          </div>
+
+          <!-- Tab 2: Architecture Diagram Panel -->
+          <div id="tab-content-architecture" class="p-6 hidden">
+            <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-5 overflow-x-auto">
+              <pre class="font-mono text-xs text-sky-400 leading-snug">
 [User Query]
      │
      ▼
@@ -280,18 +338,18 @@ Top-K Lexical Candidates                                       Top-K Semantic Ca
                                      │
                                      ▼
                              [Inference / Answer]
-      </pre>
-    </div>
-  </div>
+              </pre>
+            </div>
+          </div>
 
-  <!-- Tab 3: Code Implementation Panel -->
-  <div id="tab-content-code" class="p-6 hidden">
-    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 overflow-x-auto">
-      <div class="flex justify-between text-[11px] font-mono text-slate-500 pb-2 border-b border-slate-800 mb-3">
-        <span>rag_engine/router.py</span>
-        <span>Python / FastAPI</span>
-      </div>
-      <pre class="font-mono text-xs text-slate-300 leading-relaxed">
+          <!-- Tab 3: Code Implementation Panel -->
+          <div id="tab-content-code" class="p-6 hidden">
+            <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 overflow-x-auto">
+              <div class="flex justify-between text-[11px] font-mono text-slate-500 pb-2 border-b border-slate-800 mb-3">
+                <span>rag_engine/router.py</span>
+                <span>Python / FastAPI</span>
+              </div>
+              <pre class="font-mono text-xs text-slate-300 leading-relaxed">
 <span class="text-purple-400">async def</span> <span class="text-sky-400">hybrid_retrieval</span>(query: <span class="text-emerald-400">str</span>, top_k: <span class="text-emerald-400">int</span> = <span class="text-amber-300">5</span>):
     cache_key = hashlib.sha256(query.encode()).hexdigest()
     
@@ -310,12 +368,12 @@ Top-K Lexical Candidates                                       Top-K Semantic Ca
 
     <span class="text-purple-400">await</span> redis_client.set(cache_key, json.dumps(top_docs), ex=<span class="text-amber-300">3600</span>)
     <span class="text-purple-400">return</span> top_docs</pre>
-    </div>
-  </div>
+            </div>
+          </div>
 
-</div>
+        </div>
 
-        <!-- Project 2: Financial Ledger -->
+        <!-- Project 4: Financial Ledger -->
         <div class="p-6 sm:p-7 rounded-2xl bg-slate-900/60 backdrop-blur-md border border-slate-800/90 hover:border-slate-700 transition-all space-y-4 shadow-xl">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div class="space-y-1">
@@ -378,7 +436,7 @@ Top-K Lexical Candidates                                       Top-K Semantic Ca
         <div class="p-5 rounded-xl bg-slate-900/60 backdrop-blur-md border border-slate-800/80 space-y-2">
           <span class="text-xs font-mono uppercase tracking-wider text-sky-400 block">Tools & Testing</span>
           <p class="text-sm text-slate-300 leading-relaxed">
-            Git, GCC/MinGW, Pytest, Pandas, NumPy, Linux CLI
+            Git, GCC/MinGW, Pytest, Pandas, NumPy, Linux CLI, PyInstaller
           </p>
         </div>
       </div>
@@ -387,11 +445,19 @@ Top-K Lexical Candidates                                       Top-K Semantic Ca
     <!-- Education & Credentials -->
     <section id="education" class="space-y-6">
       <div class="border-b border-slate-800 pb-3">
-        <h2 class="text-xs font-mono uppercase tracking-widest text-sky-400">Academic Background</h2>
-        <p class="text-xl font-semibold text-white mt-1">Degrees & Verified Credentials</p>
+        <h2 class="text-xs font-mono uppercase tracking-widest text-sky-400">Academic Background & Recognition</h2>
+        <p class="text-xl font-semibold text-white mt-1">Degrees, Honors & Verified Credentials</p>
       </div>
 
       <div class="space-y-3 font-mono text-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-xl bg-amber-950/20 backdrop-blur-md border border-amber-800/50">
+          <div>
+            <span class="font-medium text-amber-300">3rd Place Winner — National-Level Hackathon</span>
+            <span class="text-slate-400 text-xs block sm:inline sm:ml-2">· Quantum Computing Learning & Cohort Progress Platform</span>
+          </div>
+          <span class="text-amber-300 text-xs mt-1 sm:mt-0">Nov 2026</span>
+        </div>
+
         <div class="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-xl bg-slate-900/60 backdrop-blur-md border border-slate-800/80">
           <div>
             <span class="font-medium text-white">M.Tech in Computer Science</span>
